@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="110" viewBox="0 0 400 110">
+  <!-- Fundo arredondado roxo -->
+  <rect x="5" y="5" width="390" height="100" rx="50" ry="50" fill="#4B0082" stroke="white" stroke-width="3"/>
+
+  <!-- Texto centralizado no espaço antes do triângulo -->
+  <text x="168" y="68" font-family="Arial, sans-serif" font-weight="bold" font-size="32" fill="white" text-anchor="middle">
+    Saiba mais
+  </text>
+
+  <!-- Seta branca -->
+  <polygon points="300,40 340,55 300,70" fill="white"/>
+</svg>
